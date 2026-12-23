@@ -52,7 +52,7 @@ var flathtmlgenerator = yeoman.generators.Base.extend(
 
         template = ( this.isMobile ) ? 'mobile' : 'wired';
 
-        this.template('www/_'+template+'Index.html', 'whitebox/stories/'+context.storyId+'/index.html', context);
+        this.template('www/_'+template+'Index.html', 'whitebox/stories/'+this.storyId+'/index.html', context);
     },
 
     end: function () 
